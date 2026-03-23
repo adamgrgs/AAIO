@@ -1,0 +1,41 @@
+---
+import '../styles/global.css';
+
+interface Props {
+	title: string;
+	description: string;
+}
+
+const { title, description } = Astro.props;
+
+// JSON-LD structured data for AI Agent Optimization
+const schema = {
+	"@context": "https://schema.org",
+	"@type": "WebSite",
+	"name": "AAIO - Agentic AI Optimisation",
+	"description": description,
+	"url": "https://aaio.example.com",
+	"potentialAction": {
+		"@type": "SearchAction",
+		"target": "https://aaio.example.com/search?q={search_term_string}",
+		"query-input": "required name=search_term_string"
+	}
+};
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="description" content={description} />
+		<meta name="viewport" content="width=device-width" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<meta name="generator" content={Astro.generator} />
+		<title>{title}</title>
+		<!-- AAIO Best Practice: Inject semantic structured data for algorithmic parsing -->
+		<script type="application/ld+json" set:html={JSON.stringify(schema)} />
+	</head>
+	<body>
+		<slot />
+	</body>
+</html>

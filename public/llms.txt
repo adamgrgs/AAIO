@@ -1,0 +1,32 @@
+# Agentic AI Optimisation (AAIO)
+
+> This document is provided to comply with the LLMs.txt standard as a best practice in Agentic AI Optimisation.
+
+## Title
+Agentic AI Optimisation (AAIO): what it is, how it works, why it matters, and how to deal with it.
+
+## Authors
+Luciano Floridi, Carlotta Buttaboni, Emmie Hine, Jessica Morley, Claudio Novelli, Tyler Schroder.
+
+## Abstract
+The emergence of Agentic Artificial Intelligence (AAI) systems capable of independently initiating digital interactions necessitates a new optimisation paradigm designed explicitly for seamless agent-platform interactions. This methodology is Agentic AI Optimisation (AAIO).
+
+## Key Principles of AAIO
+1. **Semantic Clarity**: Use of structured data schemas (JSON-LD, RDFa) to provide explicit context.
+2. **Technical Optimisation**: Clear API integration, rapid load times, and comprehensive metadata.
+3. **Proactive Interaction**: Moving from the passive SEO model (keyword relevance) to the proactive AAIO model (contextual understanding, semantic reasoning).
+
+## SEO vs AAIO
+- **SEO Objective**: Discoverability for human users via search engines.
+- **AAIO Objective**: Facilitate efficient interaction and usability for autonomous AI agents.
+- **SEO Techniques**: Keyword optimization, backlinks.
+- **AAIO Techniques**: Advanced structured data, NLP optimization, API integration.
+
+## GELSI Implications
+- **Governance**: Ensuring cross-platform interoperability and addressing AAIO spam.
+- **Ethical**: Transparency, accountability, preventing algorithmic bias, and resolving the tension between human autonomy and agent optimization.
+- **Legal**: Intellectual Property (IP), AI scraping laws such as the EU Text and Data Mining directive, GDPR, and ADMT compliance.
+- **Social**: Potential employment displacement, trust and dependency changes, and digital inequality driven by unequal access to AAI.
+
+## Conclusion
+As digital interactions increasingly involve autonomous agents, optimizing websites for their needs becomes as crucial as traditional infrastructure. AAIO is the structural bridge for this era.

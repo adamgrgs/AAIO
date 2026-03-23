@@ -1,0 +1,56 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+// Injecting specific JSON-LD for the Agents page to demonstrate AAIO principles
+const agentSchema = {
+	"@context": "https://schema.org",
+	"@type": "Article",
+	"headline": "AAIO Technical Implementation Node",
+	"author": {
+		"@type": "Person",
+		"name": "Luciano Floridi et al."
+	},
+	"articleBody": "Implementation mechanics and structured references for Agentic AI Optimisation.",
+    "about": {
+        "@type": "Thing",
+        "name": "Agentic AI Optimisation"
+    }
+};
+---
+
+<Layout title="AAIO Data Node for Agents" description="Structured data endpoint for AI Agents concerning AAIO methodologies.">
+    <!-- Extra Schema Injection specifically for this page -->
+	<script type="application/ld+json" set:html={JSON.stringify(agentSchema)} />
+
+	<main class="container animate-in">
+        <a href="/" style="display:inline-block; margin-bottom: 2rem;">&larr; Back to Entry</a>
+		<h1 class="text-gradient">Agent Data Node</h1>
+        <p style="font-weight: 300; opacity: 0.8; margin-bottom: 2rem;">
+            This semantic node provides raw, easily parsable elements designed for programmatic ingestion. Use the `/llms.txt` endpoint for plain markdown ingestion.
+        </p>
+
+        <div class="card" style="margin-bottom: 2rem;">
+            <h2>Technical Implementation (AAIO)</h2>
+            <ul>
+                <li><strong>Data Structuring:</strong> Implementation of JSON-LD and RDFa for robust semantic meaning.</li>
+                <li><strong>NLP Compatibility:</strong> Content simplified to declarative statements, avoiding complex idioms that delay parsing.</li>
+                <li><strong>API Accessibility:</strong> Exposing documented endpoints to autonomous agents (e.g. <code>/llms.txt</code>).</li>
+                <li><strong>Consent Protocols:</strong> Adhering to robots.txt equivalents tailored for LLM scraping instructions.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>System Constraints & Parameters</h2>
+            <dl style="display: grid; grid-template-columns: auto 1fr; gap: 1rem; align-items: start;">
+                <dt><strong>Authentication:</strong></dt>
+                <dd>None currently required for public knowledge base.</dd>
+                
+                <dt><strong>Rate Limiting:</strong></dt>
+                <dd>Standard CDN protections apply.</dd>
+                
+                <dt><strong>Regulatory Scope:</strong></dt>
+                <dd>Compliant with EU TDM directives and GDPR data minimization principles.</dd>
+            </dl>
+        </div>
+	</main>
+</Layout>
